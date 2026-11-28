@@ -1,0 +1,8 @@
+command_id: 7E2.7EA.221941|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_TRANS_ISS: 1098.25
+  response: 7EA056219411129
+- expected_values:
+    SIERRA2500_TRANS_ISS: 1123.75
+  response: 7EA05621941118F

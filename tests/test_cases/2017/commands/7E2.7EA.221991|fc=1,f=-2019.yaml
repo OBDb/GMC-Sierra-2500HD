@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.221991|fc=1,f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_TC_SLIP_VSS: 11.625
+  response: 7EA05621991005D

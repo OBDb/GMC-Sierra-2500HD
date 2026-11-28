@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221145|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_HEATED_OXYGEN_SENS: 18
+  response: '7E80462114512'
+- expected_values:
+    SIERRA2500_HEATED_OXYGEN_SENS: 21
+  response: '7E80462114515'
+- expected_values:
+    SIERRA2500_HEATED_OXYGEN_SENS: 119
+  response: '7E80462114577'

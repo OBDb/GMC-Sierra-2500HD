@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2212C3|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_INJECTOR_DUTY_CYCLE_BANK_1: 1.545
+  response: 7E8056212C30067
+- expected_values:
+    SIERRA2500_INJECTOR_DUTY_CYCLE_BANK_1: 1.59
+  response: 7E8056212C3006A
+- expected_values:
+    SIERRA2500_INJECTOR_DUTY_CYCLE_BANK_1: 1.605
+  response: 7E8056212C3006B
