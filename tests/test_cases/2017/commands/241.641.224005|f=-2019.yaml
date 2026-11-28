@@ -1,0 +1,5 @@
+command_id: 241.641.224005|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_TID_FL: 2989306364
+  response: 64107624005B22D31FC

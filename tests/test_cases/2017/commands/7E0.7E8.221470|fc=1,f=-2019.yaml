@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.221470|fc=1,f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_EOP_DA11: 180
+  response: 7E8046214702D
+- expected_values:
+    SIERRA2500_EOP_DA11: 184
+  response: 7E8046214702E

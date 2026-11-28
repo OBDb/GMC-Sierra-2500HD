@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220042|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_M_CTRL_MODULE_V: 0
+  response: '7E8056200420000'
+- expected_values:
+    SIERRA2500_M_CTRL_MODULE_V: 12.176
+  response: 7E8056200422F90
+- expected_values:
+    SIERRA2500_M_CTRL_MODULE_V: 12.401
+  response: '7E8056200423071'

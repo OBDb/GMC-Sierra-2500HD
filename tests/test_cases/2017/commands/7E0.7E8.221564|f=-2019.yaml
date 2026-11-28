@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221564|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_AC_HIGH_SIDE_P: 98.98
+  response: '7E80462156431'
+- expected_values:
+    SIERRA2500_AC_HIGH_SIDE_P: 101
+  response: '7E80462156432'
+- expected_values:
+    SIERRA2500_AC_HIGH_SIDE_P: 103.02
+  response: '7E80462156433'

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221141|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_IGN_1_V: 8.8
+  response: '7E80462114158'
+- expected_values:
+    SIERRA2500_IGN_1_V: 12.2
+  response: 7E8046211417A
+- expected_values:
+    SIERRA2500_IGN_1_V: 13.2
+  response: '7E80462114184'

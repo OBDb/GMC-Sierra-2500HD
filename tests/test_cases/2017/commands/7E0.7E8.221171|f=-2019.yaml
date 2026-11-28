@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221171|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_EGR_DUTY: 0
+  response: '7E80462117100'
+- expected_values:
+    SIERRA2500_EGR_DUTY: 35.29412
+  response: 7E8046211715A
+- expected_values:
+    SIERRA2500_EGR_DUTY: 51.76471
+  response: '7E80462117184'

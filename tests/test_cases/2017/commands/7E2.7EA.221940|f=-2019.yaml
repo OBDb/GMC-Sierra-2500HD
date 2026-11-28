@@ -1,0 +1,5 @@
+command_id: 7E2.7EA.221940|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_ATF_T: 50
+  response: 7EA046219405A

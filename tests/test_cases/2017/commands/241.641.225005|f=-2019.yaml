@@ -1,0 +1,5 @@
+command_id: 241.641.225005|f=-2019
+test_cases:
+- expected_values:
+    SIERRA2500_TP_FL: 442.75
+  response: 641056250051BAC
